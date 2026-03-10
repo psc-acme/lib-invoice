@@ -1,0 +1,41 @@
+{
+    "name": "psc-acme/lib-invoice",
+    "description": "Package lib-invoice for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\LibInvoice\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "symfony/console": "^7.0",
+        "laravel/framework": "^11.0",
+        "ramsey/uuid": "^4.0",
+        "psr/event-dispatcher": "^1.0",
+        "psc-acme/driver-billing": "^1.0",
+        "psc-acme/wrapper-billing": "^1.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan-symfony": "^1.0",
+        "behat/behat": "^3.14"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
